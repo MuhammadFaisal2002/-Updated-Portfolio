@@ -17,6 +17,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Faisal Abshar | Full Stack Developer",
   description: "Portfolio of Muhammad Faisal Abshar, a Full Stack Developer specializing in Next.js, React, Node.js, and Laravel.",
+  verification: {
+    google: "wK1zG3OzfeCAkxiSW-X8gC6IDiEYE9WIsJiPWPn94l4",
+  },
 };
 
 // Runs before hydration so a saved light theme never flashes dark first.
